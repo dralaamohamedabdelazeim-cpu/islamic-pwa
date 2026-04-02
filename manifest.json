@@ -1,0 +1,26 @@
+{
+  "name": "تطبيق محمد عبد العظيم الإسلامي",
+  "short_name": "إسلامي",
+  "description": "تطبيق إسلامي - مواقيت الصلاة والأذكار والتسبيح",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#07070f",
+  "theme_color": "#c9a84c",
+  "orientation": "portrait",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
